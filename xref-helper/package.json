@@ -182,7 +182,7 @@
     "@typescript-eslint/parser": "^8.27.0",
     "@vscode/test-electron": "^2.5.2",
     "@vscode/vsce": "^3.9.2",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.2",
     "esbuild": "^0.28.1",
     "eslint": "^9.31.0",
     "glob": "^15.0.0",
