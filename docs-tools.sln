@@ -4,8 +4,6 @@ VisualStudioVersion = 18.1.11312.151
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CleanRepo", "cleanrepo\CleanRepo.csproj", "{2BBD8090-3B66-4B57-807E-3A5BC41CC5A9}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ImportIssues", ".github\actions\sequester\ImportIssues\ImportIssues.csproj", "{5A3905AD-63DC-47CA-9C2B-5661E99C5BA6}"
-EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DotNet.DocsTools", "DotNet.DocsTools\DotNet.DocsTools.csproj", "{2FAA5126-248D-4B18-ADF0-5D7751028A90}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "IssueCloser", "IssueCloser\IssueCloser.csproj", "{5051D4FB-D8E5-4EAB-8C50-78E62CB8B8DA}"
@@ -25,11 +23,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 		.github\workflows\dotnet-build-validation.yml = .github\workflows\dotnet-build-validation.yml
 		LICENSE = LICENSE
 		LICENSE-CODE = LICENSE-CODE
-		.github\workflows\quest-bulk.yml = .github\workflows\quest-bulk.yml
-		quest-config.json = quest-config.json
-		.github\workflows\quest.yml = .github\workflows\quest.yml
 		README.md = README.md
-		sequester.Dockerfile = sequester.Dockerfile
 		ThirdPartyNotices.md = ThirdPartyNotices.md
 		whatsnew.Dockerfile = whatsnew.Dockerfile
 	EndProjectSection
@@ -50,10 +44,6 @@ Global
 		{2BBD8090-3B66-4B57-807E-3A5BC41CC5A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2BBD8090-3B66-4B57-807E-3A5BC41CC5A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2BBD8090-3B66-4B57-807E-3A5BC41CC5A9}.Release|Any CPU.Build.0 = Release|Any CPU
-		{5A3905AD-63DC-47CA-9C2B-5661E99C5BA6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{5A3905AD-63DC-47CA-9C2B-5661E99C5BA6}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{5A3905AD-63DC-47CA-9C2B-5661E99C5BA6}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{5A3905AD-63DC-47CA-9C2B-5661E99C5BA6}.Release|Any CPU.Build.0 = Release|Any CPU
 		{2FAA5126-248D-4B18-ADF0-5D7751028A90}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{2FAA5126-248D-4B18-ADF0-5D7751028A90}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2FAA5126-248D-4B18-ADF0-5D7751028A90}.Release|Any CPU.ActiveCfg = Release|Any CPU
