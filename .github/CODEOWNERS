@@ -1,7 +1,6 @@
 
 *  @dotnet/docs
 
-.github/actions/sequester/ @BillWagner
 cleanrepo/ @gewarren
 DotNet.DocsTools/ @BillWagner
 DotNet.DocsToolsTests/ @BillWagner
